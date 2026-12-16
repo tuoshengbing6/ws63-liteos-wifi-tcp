@@ -1,0 +1,9 @@
+在 src/application/samples/peripheral/CMakeLists.txt 的 set(SOURCES "${SOURCES}" PARENT_SCOPE) 之前追加：
+
+if(DEFINED CONFIG_SAMPLE_SUPPORT_WIFI_AP_TCP)
+    add_subdirectory_if_exist(wifi_ap_tcp)
+endif()
+
+if(DEFINED CONFIG_SAMPLE_SUPPORT_WIFI_STA_TCP)
+    add_subdirectory_if_exist(wifi_sta_tcp)
+endif()

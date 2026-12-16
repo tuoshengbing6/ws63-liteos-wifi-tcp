@@ -1,0 +1,17 @@
+在 src/application/samples/peripheral/Kconfig 末尾追加：
+
+config SAMPLE_SUPPORT_WIFI_AP_TCP
+    bool
+    prompt "Support WIFI AP TCP Sample."
+    default n
+    depends on ENABLE_PERIPHERAL_SAMPLE
+    help
+        This option means support WIFI AP TCP Sample (SoftAP + TCP server + UART).
+
+config SAMPLE_SUPPORT_WIFI_STA_TCP
+    bool
+    prompt "Support WIFI STA TCP Sample."
+    default n
+    depends on ENABLE_PERIPHERAL_SAMPLE
+    help
+        This option means support WIFI STA TCP Sample (STA + TCP client + UART).
